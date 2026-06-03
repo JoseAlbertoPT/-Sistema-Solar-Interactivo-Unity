@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MenuPrincipal.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/MapaSolar.unity
+    guid: aa1760a18a94c184081f1a6807370251
+  - enabled: 1
+    path: Assets/Mercurio.unity
+    guid: a88253c11ac5a2d419141b64eaf827d5
+  - enabled: 1
+    path: Assets/Venus.unity
+    guid: 7bcfea5a45a93cc42bf5e5246b47d0b6
+  - enabled: 1
+    path: Assets/Tierra.unity
+    guid: 4efd6cf69539b6a48938d5319bfdb513
+  - enabled: 1
+    path: Assets/Marte.unity
+    guid: 4bb59c9d29b4cba46a8eaeeafc3c377a
+  - enabled: 1
+    path: "Assets/J\xFApiter.unity"
+    guid: ddb48c8b472bb4348a4831af309c2a27
+  - enabled: 1
+    path: Assets/Saturno.unity
+    guid: 3185ff022dfab444297cf807ac0dc461
+  - enabled: 1
+    path: Assets/Urano.unity
+    guid: a2c31228e0359b942ab7bc9cffd9bc7a
+  - enabled: 1
+    path: Assets/Neptuno.unity
+    guid: 0c9d7cf33e130a148b8fa2a029d9b9b9
+  - enabled: 1
+    path: Assets/Scenes/Opciones.unity
+    guid: 9245d59c1281bff4b9806f3fb7b21f3c
+  m_configObjects: {}
